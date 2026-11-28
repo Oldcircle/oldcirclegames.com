@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Oldcircle</title>
+<meta name="description" content="Oldcircle is a small independent studio in Shenzhen, China, making pixel games and gem films. Every stone on this page is cut in real time by our own engine: no models, no textures, just planes and light.">
+<meta name="theme-color" content="#dedad7">
+<link rel="canonical" href="https://oldcirclegames.com/support.html">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/pixelify-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="doc">
+
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/brand/oldcircle-lockup-h-light.svg" alt="Oldcircle" width="129" height="48"></a>
+  <nav><a href="index.html#collection">Gems</a><a href="index.html#films">Films</a><a href="index.html#games">Games</a><a href="press.html">Press</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</header>
+<main>
+<section class="doc-wrap"><article class="paper prose">
+  <h1>Support</h1>
+  <p>Email us at <a href="mailto:support@oldcirclegames.com">support@oldcirclegames.com</a>. We reply within 3 business days, in English or Chinese.</p>
+  <p>To help us find your account quickly, please include:</p>
+  <ul>
+    <li>the game and the platform you play on (for example <em>Lumicut on TikTok</em>);</li>
+    <li>your player ID, shown on the game's settings screen;</li>
+    <li>what happened, and a screenshot if you have one.</li>
+  </ul>
+
+  <h2 id="faq">Common questions</h2>
+  <h3>My progress is gone</h3>
+  <p>Progress is saved through the platform you play on. Make sure you are signed in to the same account and have updated the app. If it is still missing, email us with your player ID.</p>
+  <h3>I paid but did not receive my item</h3>
+  <p>Restart the game first; pending purchases are delivered on launch. If the item is still missing after 24 hours, email us with your player ID and the order number from your payment receipt.</p>
+  <h3>Refunds</h3>
+  <p>Payments are processed by the platform you play on, so refunds follow that platform's refund process. Contact us as well and we will help where we can.</p>
+  <h3 id="delete">Delete my data</h3>
+  <p>Email us with the subject <em>Delete my data</em> and your player ID. We delete the data we hold within 30 days, except records the law requires us to keep. Details are in each game's privacy policy.</p>
+  <h3>Report a bug or inappropriate content</h3>
+  <p>Email us with steps to reproduce. We read every report.</p>
+</article></section>
+
+</main>
+<footer>
+  <div class="foot">
+    <div>
+      <p class="foot-brand"><img src="img/brand/oldcircle-lockup-h-light.svg" alt="Oldcircle" width="108" height="40"></p>
+      <p>Shenzhen Longhua Minzhi Bochuang Weilai Software Development Studio<br><span lang="zh-CN">深圳市龙华区民治街道博创未来软件开发工作室（个体工商户）</span><br>Shenzhen, Guangdong, China</p>
+    </div>
+    <div>
+      <p><a href="press.html">Press kit</a><br><a href="support.html">Support</a><br><a href="privacy.html">Privacy</a><br><a href="terms.html">Terms of Service</a></p>
+      <p><a href="mailto:support@oldcirclegames.com">support@oldcirclegames.com</a></p>
+    </div>
+  </div>
+  <p class="copy">© 2026 Oldcircle. Every gem shown here was rendered in our own engine.</p>
+</footer>
+<script>
+(() => {
+  const vids = document.querySelectorAll("video[data-auto]");
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting) { v.play().catch(() => {}); } else { v.pause(); }
+  }), { rootMargin: "150px" });
+  vids.forEach(v => io.observe(v));
+})();
+</script>
+</body>
+</html>

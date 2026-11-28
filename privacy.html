@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Oldcircle</title>
+<meta name="description" content="Oldcircle is a small independent studio in Shenzhen, China, making pixel games and gem films. Every stone on this page is cut in real time by our own engine: no models, no textures, just planes and light.">
+<meta name="theme-color" content="#dedad7">
+<link rel="canonical" href="https://oldcirclegames.com/privacy.html">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/pixelify-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="doc">
+
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/brand/oldcircle-lockup-h-light.svg" alt="Oldcircle" width="129" height="48"></a>
+  <nav><a href="index.html#collection">Gems</a><a href="index.html#films">Films</a><a href="index.html#games">Games</a><a href="press.html">Press</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</header>
+<main>
+<section class="doc-wrap"><article class="paper prose">
+  <h1>Privacy</h1>
+  <p class="muted">Last updated: 2026-11-28</p>
+  <h2>Our games</h2>
+  <p>Each game has its own privacy policy that lists exactly what it collects on each platform:</p>
+  <ul><li><a href="games/lumicut/privacy.html">Lumicut: Pixel Gem — Privacy Policy</a></li></ul>
+  <h2>This website</h2>
+  <p>This website has no accounts, cookies, analytics, ads or third-party trackers, and loads no third-party scripts or fonts. It is a static site; our hosting provider may keep standard server logs (such as IP addresses) for security and reliability, under its own privacy policy. We do not receive those logs.</p>
+  <p>If you email us, we use your message and email address only to answer you, and delete them when they are no longer needed.</p>
+  <h2>Contact</h2>
+  <p>Shenzhen Longhua Minzhi Bochuang Weilai Software Development Studio (Oldcircle), Shenzhen, Guangdong, China. Email: <a href="mailto:support@oldcirclegames.com">support@oldcirclegames.com</a></p>
+</article></section>
+
+</main>
+<footer>
+  <div class="foot">
+    <div>
+      <p class="foot-brand"><img src="img/brand/oldcircle-lockup-h-light.svg" alt="Oldcircle" width="108" height="40"></p>
+      <p>Shenzhen Longhua Minzhi Bochuang Weilai Software Development Studio<br><span lang="zh-CN">深圳市龙华区民治街道博创未来软件开发工作室（个体工商户）</span><br>Shenzhen, Guangdong, China</p>
+    </div>
+    <div>
+      <p><a href="press.html">Press kit</a><br><a href="support.html">Support</a><br><a href="privacy.html">Privacy</a><br><a href="terms.html">Terms of Service</a></p>
+      <p><a href="mailto:support@oldcirclegames.com">support@oldcirclegames.com</a></p>
+    </div>
+  </div>
+  <p class="copy">© 2026 Oldcircle. Every gem shown here was rendered in our own engine.</p>
+</footer>
+<script>
+(() => {
+  const vids = document.querySelectorAll("video[data-auto]");
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target;
+    if (e.isIntersecting) { v.play().catch(() => {}); } else { v.pause(); }
+  }), { rootMargin: "150px" });
+  vids.forEach(v => io.observe(v));
+})();
+</script>
+</body>
+</html>
